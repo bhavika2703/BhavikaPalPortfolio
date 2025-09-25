@@ -3,7 +3,8 @@ import 'package:portfolio/utility/colors.dart';
 import 'package:portfolio/widgets/hover_menu.dart';
 
 class HeaderView extends StatefulWidget {
-  const HeaderView({super.key});
+ final Function(String) onMenuTap;
+  const HeaderView({super.key, required this.onMenuTap});
 
   @override
   State<HeaderView> createState() => _HeaderViewState();
@@ -43,7 +44,10 @@ class _HeaderViewState extends State<HeaderView> {
                         horizontal: 15,
                         vertical: 12,
                       ),
-                      child: HoverMenuItem(title: item['name']!, onTap: () {}),
+                      child: HoverMenuItem(title: item['name']!, onTap: () {
+                        widget.onMenuTap(item['key']!);
+
+                      }),
                     );
                   }).toList(),
                 ),
