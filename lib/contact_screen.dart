@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:portfolio/resume_screen.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class ContactSection extends StatelessWidget {
@@ -35,6 +36,15 @@ class ContactSection extends StatelessWidget {
               onPressed: () => _launchURL("https://github.com/bhavika2703"),
               icon: const Icon(Icons.code),
               label: const Text("GitHub"),
+            ),
+            ElevatedButton.icon(
+              onPressed: () {
+                Navigator.push(context, MaterialPageRoute(builder:(context) {
+                  return ResumeScreen();
+                },));
+              },
+              icon: const Icon(Icons.picture_as_pdf),
+              label: const Text("Resume"),
             ),
           ],
         ),

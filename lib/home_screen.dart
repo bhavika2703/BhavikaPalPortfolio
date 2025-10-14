@@ -3,7 +3,7 @@ import 'package:portfolio/about_screen.dart';
 import 'package:portfolio/contact_screen.dart';
 import 'package:portfolio/education.dart.dart';
 import 'package:portfolio/experience.dart';
-import 'package:portfolio/project_screen.dart';
+import 'package:portfolio/experience/project_screen.dart';
 import 'package:portfolio/skill.dart';
 import 'package:portfolio/utility/colors.dart';
 import 'package:portfolio/widgets/header_view.dart';
@@ -86,7 +86,7 @@ class _HomeScreenState extends State<HomeScreen> {
               const ExperienceSection(),
             ),
             _buildSection(_sectionKeys['education']!, const EducationSection()),
-            _buildSection(_sectionKeys['skills']!, const SkillsSection()),
+            _buildSection(_sectionKeys['skills']!, const SkillsSectionModern()),
             _buildSection(_sectionKeys['contact']!, const ContactSection()),
           ],
         ),
